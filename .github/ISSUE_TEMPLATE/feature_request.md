@@ -16,5 +16,5 @@ Show how you would like to use it (for example, a command-line option or sample 
 
 ## Notes
 
-- See [ROADMAP.md](../../ROADMAP.md) for what is currently planned and what is out of scope.
+- See [ROADMAP.md](https://github.com/ktrubilo9/packetlens/blob/main/ROADMAP.md) for what is currently planned and what is out of scope.
 - If referencing packet captures, use only synthetic or public captures — never real user or subscriber data.
